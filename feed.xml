@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+  <title>Alte Akten</title><link>https://alteakten.de/</link><language>de</language>
+  <description>Historische Kriminalfälle aus dem deutschsprachigen Raum</description>
+  <item>
+    <title>Besuch im Rathaus</title>
+    <link>https://alteakten.de/fall/der-hauptmann-von-koepenick.html</link>
+    <guid>https://alteakten.de/fall/der-hauptmann-von-koepenick.html</guid>
+    <pubDate>Thu, 26 Nov 2026 19:00:00 +0100</pubDate>
+    <description>Köpenick bei Berlin, 16. Oktober 1906. Vor dem Rathaus marschiert ein Trupp Soldaten auf, an der Spitze ein Hauptmann in preußischer Uniform. Er lässt die Ausgänge besetzen.</description>
+  </item>
+  <item>
+    <title>Weiße Körnchen</title>
+    <link>https://alteakten.de/fall/der-fall-gesche-gottfried.html</link>
+    <guid>https://alteakten.de/fall/der-fall-gesche-gottfried.html</guid>
+    <pubDate>Tue, 24 Nov 2026 19:00:00 +0100</pubDate>
+    <description>Bremen, in den 1820er-Jahren. Der Radmachermeister Johann Christoph Rumpff fühlt sich seit Wochen elend. Nach fast jeder Mahlzeit wird ihm übel. Seine Frau ist bereits tot.</description>
+  </item>
+</channel></rss>
